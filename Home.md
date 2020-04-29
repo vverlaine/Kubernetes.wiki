@@ -1,1 +1,1 @@
-![](Arquitectura.png)
+f
